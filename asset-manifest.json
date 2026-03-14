@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tend-website/static/css/main.01dcfb62.css",
+    "main.js": "/tend-website/static/js/main.165d222e.js",
+    "index.html": "/tend-website/index.html",
+    "main.01dcfb62.css.map": "/tend-website/static/css/main.01dcfb62.css.map",
+    "main.165d222e.js.map": "/tend-website/static/js/main.165d222e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.01dcfb62.css",
+    "static/js/main.165d222e.js"
+  ]
+}
