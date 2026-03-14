@@ -1,0 +1,23 @@
+.testimonial-card {
+  min-width: 600px;
+
+  flex-shrink: 0;
+}
+
+.text {
+  font-size: 22px;
+
+  line-height: 1.6;
+
+  margin-bottom: 25px;
+}
+
+.testimonials-grid {
+  display: grid;
+
+  grid-template-columns:
+    400px
+    1fr;
+
+  gap: 120px;
+}

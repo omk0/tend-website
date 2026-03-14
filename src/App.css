@@ -1,38 +1,88 @@
-.App {
-  text-align: center;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  font-family: Inter, Arial, sans-serif;
+  color: #111;
+  background: #f6f6f6;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+section {
+  padding: 120px 80px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.container {
+  max-width: 1440px;
+  margin: auto;
+}
+
+h2 {
+  font-size: 40px;
+  margin-bottom: 50px;
+}
+
+.card-gap {
+  gap: 40px;
+}
+
+h1 {
+  font-size: 56px;
+  line-height: 1.1;
+  font-weight: 500;
+}
+
+p {
+  line-height: 1.6;
+  color: #555;
+}
+
+.slider {
+  scroll-snap-type: x mandatory;
+}
+
+.ref-card {
+  scroll-snap-align: start;
+}
+
+.slider {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+
+  gap: 40px;
+
+  overflow-x: auto;
+
+  scroll-behavior: smooth;
+
+  cursor: grab;
+
+  padding-bottom: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.slider:active {
+  cursor: grabbing;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.progress-container {
+  height: 2px;
+
+  background: #ddd;
+
+  margin-top: 40px;
+}
+
+.progress-bar {
+  height: 2px;
+
+  background: black;
+
+  width: 0%;
+
+  transition: 0.2s;
 }

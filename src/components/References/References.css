@@ -1,0 +1,48 @@
+.slider {
+  display: flex;
+
+  gap: 40px;
+
+  overflow-x: auto;
+
+  scroll-behavior: smooth;
+
+  cursor: grab;
+
+  padding-bottom: 10px;
+}
+
+.slider:active {
+  cursor: grabbing;
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.ref-card {
+  min-width: 420px;
+
+  flex-shrink: 0;
+}
+
+.ref-card img {
+  width: 100%;
+  height: 260px;
+
+  object-fit: cover;
+
+  margin-bottom: 15px;
+}
+
+.references-header {
+  display: flex;
+
+  justify-content: flex-end;
+
+  margin-bottom: 40px;
+}
+
+.references-header h2 {
+  font-size: 36px;
+}

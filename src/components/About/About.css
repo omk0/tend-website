@@ -1,0 +1,15 @@
+.about-grid {
+  display: grid;
+
+  grid-template-columns:
+    400px
+    1fr;
+
+  gap: 120px;
+}
+
+.about-right {
+  max-width: 600px;
+
+  line-height: 1.6;
+}

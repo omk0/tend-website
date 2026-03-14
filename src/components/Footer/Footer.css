@@ -1,0 +1,25 @@
+.footer {
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 40px 60px;
+
+  background: white;
+
+  border-top: 1px solid #eee;
+}
+
+.footer-links {
+  display: flex;
+
+  gap: 30px;
+
+  font-size: 14px;
+}
+
+.footer-social {
+  display: flex;
+
+  gap: 20px;
+}

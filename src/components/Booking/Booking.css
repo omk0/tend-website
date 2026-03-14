@@ -1,0 +1,23 @@
+.booking {
+  background: #111;
+
+  color: white;
+
+  padding: 120px 80px;
+}
+
+.booking h2 {
+  font-size: 36px;
+
+  margin-bottom: 20px;
+}
+
+.booking-btn {
+  display: inline-block;
+
+  margin-top: 30px;
+
+  border: 1px solid white;
+
+  padding: 12px 30px;
+}

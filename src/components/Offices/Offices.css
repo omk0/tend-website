@@ -1,0 +1,63 @@
+.offices {
+  background: #f6f6f6;
+}
+
+.offices-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.office-card {
+  height: 220px;
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: white;
+
+  border: 1px solid #ddd;
+
+  overflow: hidden;
+
+  cursor: pointer;
+}
+
+.office-card img {
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  opacity: 0;
+
+  transition: 0.4s;
+}
+
+.office-card:hover img {
+  opacity: 1;
+}
+
+.office-card h3 {
+  z-index: 2;
+
+  transition: 0.3s;
+}
+
+.office-card:hover h3 {
+  color: white;
+}
+
+.office-card a {
+  z-index: 2;
+
+  color: white;
+
+  font-size: 14px;
+}

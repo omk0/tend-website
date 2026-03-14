@@ -1,0 +1,22 @@
+.property-card {
+  min-width: 420px;
+
+  flex-shrink: 0;
+}
+
+.property-card img {
+  width: 100%;
+  height: 260px;
+
+  object-fit: cover;
+
+  margin-bottom: 15px;
+}
+
+.properties-header {
+  display: flex;
+
+  justify-content: flex-end;
+
+  margin-bottom: 50px;
+}

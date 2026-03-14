@@ -1,0 +1,17 @@
+.webtools {
+  padding: 140px 80px;
+}
+
+.webtools-grid {
+  display: grid;
+
+  grid-template-columns: 400px 1fr;
+
+  gap: 120px;
+
+  align-items: center;
+}
+
+.webtools-letter img {
+  width: 300px;
+}
